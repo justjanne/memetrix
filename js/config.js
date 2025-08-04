@@ -17,6 +17,11 @@ const fonts = {
 		glyphSequenceLength: 57,
 		glyphTextureGridSize: [8, 8],
 	},
+	music: {
+		glyphMSDFURL: "assets/music_msdf.png",
+		glyphSequenceLength: 64,
+		glyphTextureGridSize: [8, 8],
+	},
 	megacity: {
 		// The glyphs seen in the film trilogy
 		glyphMSDFURL: "assets/megacity_msdf.png",
